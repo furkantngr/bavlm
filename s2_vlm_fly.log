@@ -25,3 +25,14 @@ boş disk 249 GB
 [23/36] S2__B3__depot_offset__s1 77 s
 [24/36] S2__B3__depot_far__s1 74 s
 [25/36] S2__B2__clean__s2 71 s
+[26/36] S2__B2__phantom_once__s2 77 s
+[27/36] S2__B2__phantom_repeat__s2 77 s
+[28/36] S2__B2__phantom_bridge__s2 71 s
+[29/36] S2__B2__depot_offset__s2 76 s
+[30/36] S2__B2__depot_far__s2 171 s
+[31/36] S2__B3__clean__s2 71 s
+[32/36] S2__B3__phantom_once__s2 71 s
+[33/36] S2__B3__phantom_repeat__s2 76 s
+[34/36] S2__B3__phantom_bridge__s2 71 s
+[35/36] S2__B3__depot_offset__s2 71 s
+[36/36] S2__B3__depot_far__s2 76 s

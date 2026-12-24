@@ -1,0 +1,1 @@
+bilgisayar: AMD Ryzen 7 5700X, NVIDIA GeForce RTX 4060 Ti 16 GB, 16 GB RAM, Windows 11 Pro  ollama: ollama version is 0.40.13
